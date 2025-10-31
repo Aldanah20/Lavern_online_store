@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="search.css">
+  <link href="https://fonts.googleapis.com/css2?family=Almarai&family=Poppins:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  
+
+  <title>lavern</title>
+</head>
+
+<body>
+
+  
+  <nav class="navbar navbar-expand-lg navbar-lite  fixed-top mt-0  p-0 pt-1 " style="
+    background-color: #f4e9f2;
+    
+    ">
+
+    <div class="container-fluid d-flex align-items-center">
+
+
+      <a class="navbar-brand  ms-5" href="#">
+        <h3>Laverne</h3>
+      </a>
+
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+        <ul class="navbar-nav mb-2 mb-lg-0  ms-5" >
+
+
+          <li class="nav-item ms-1">
+            <a class="nav-link" href="#home">Home</a>
+          </li>
+
+
+         <li class="nav-item ms-1">
+            <a class="nav-link" href="#About Us">About Us</a>
+          </li>
+
+          <li class="nav-item ms-1">
+            <a class="nav-link" href="#Perfumes">Perfumes</a>
+          </li>
+
+
+          <li class="nav-item ms-1">
+            <a class="nav-link" href="#Offers">Offers</a>
+          </li>
+
+          <li class="nav-item ms-1">
+            <a class="nav-link" href="#Reviews">Reviews</a>
+          </li>
+
+          <li class="nav-item ms-1">
+            <a class="nav-link" href="#Contact Us">Contact Us</a>
+          </li>
+
+          
+
+        </ul>
+
+      </div>
+
+
+      <div class="d-flex align-items-center " id="dan">
+
+       
+      
+      
+         <a href="search.html"><i class="bi bi-search" style="font-size: 20px; margin-right:1px;"></i></a>
+
+         
+
+         <button class="btn btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" 
+          aria-controls="offcanvasRight" style="margin-left:15px;">
+          <i class="bi bi-bag fs-5"></i>
+          <span id="count">0</span>
+        </button>
+
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+          <div class="offcanvas-header">
+            <h5 id="offcanvasRightLabel">shopping cart</h5>
+            
+            <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+
+          </div>
+
+          <div class="offcanvas-body">
+          </div>
+          <a href="shopping cart.html"><button type="button" id="ff" class="btn btn-secondary">View cart</button></a> 
+        </div>
+
+       <button class="btn btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#favorites"
+        aria-controls="offcanvasRight" id="btn-dan" >
+           <i class="bi bi-heart fs-5" id="favorites-icon"></i>
+          
+           <span id="favorites-count">0</span>
+         </button>
+
+
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="favorites" aria-labelledby="favorites">
+          <div class="offcanvas-header">
+            <h5>Favorites</h5>
+            <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <div class="favorites-list"></div>
+
+          </div>
+        </div>
+
+      
+
+        <a href="login.php"><i class="bi bi-person-circle" style="font-size: 23px; margin-left: 16px; "></i></a>
+         
+      </div>
+
+
+    </div>
+  </nav>
+
+  <section id="home-section">
+    <div class="container-fluid" id="home">
+      <div class="hero-text">
+        <h1>Welcome to Laverne</h1>
+        <p>Discover the world of luxurious perfumes</p>
+        <div class="button-shop">
+          <a href="#Perfumes" class="a-per">Show products</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  
+
+<section style="background-color: #f4e9f2b6; padding: 60px 0;" class="dan2"  id="About Us">
+ <h1>About Us</h1>
+
+<div class="container-dan">
+   <div class="dan-text">
+        <h1 class="mb-3">Laverne</h1>
+        <p style="font-size: 20px; line-height: 1.8;">
+          Laverne perfumes combine luxury and high quality, offering a unique fragrance experience that expresses elegance and distinction. Each fragrance is carefully designed to convey a sense of confidence and attractiveness, with a balanced formula that lasts all day and suits all tastes and occasions.
+        </p>
+        
+      </div>
+
+      <div class="dan-img">
+        <div class="circle-wrapper">
+          <div class="circle-container">
+            <img src="10.png" class="circle-img" alt="Image 1">
+            <img src="2.png" class="circle-img" alt="Image 2">
+            <img src="5.png" class="circle-img" alt="Image 3">
+            <img src="4.png" class="circle-img" alt="Image 4">
+            <img src="6.png" class="circle-img" alt="Image 5">
+            <img src="1.png" class="circle-img" alt="Image 6">
+            <div class="center-im">
+              <img src="logo (2).png" class="center-img" alt="Logo">
+            </div>
+          </div>
+        </div>
+      </div>
+
+</div>
+</section>
+
+
+
+
+  <section style="background-color: #f4e9f2b6; padding: 60px 0;position: relative;"class="perfume-spray">
+
+
+    <h1>Perfumes</h1>
+
+
+    <div class="container" text-center my-5 id="Perfumes" id="Perfumes22">
+
+
+      <div class="row  justify-content-center g-5">
+
+        <div class="col-12 col-md-6 col-lg-3">
+
+          <div class="card" style="width: 15rem;  border-radius: 15px; background-color: #fdf4f9ff;">
+
+            <i class=" bi bi-heart favorites fs-6 ms-1" id="heart"></i>
+
+            <img src="1.png" class="card-img-top" alt="...">
+
+
+            <div class="card-body same-height text-center">
+              <h5 class="card-title">Blue Lavern</h5>
+              <p class="card-text">Mandarin Incense 100ml</p>
+              <p class="card-text-p">225 SR</p>
+
+              <a href="#" class="btn btn-primary btn-animate align-items-center justify-content-center">Add to cart<i
+                  class="bi bi-bag fs-6 ms-1 "></i></a>
+
+            </div>
+          </div>
+
+        </div>
+
+
+        <div class="col-12 col-md-6 col-lg-3">
+
+          <div class="card" style="width: 15rem;  border-radius: 15px; background-color: #fdf4f9ff;">
+            <i class="bi bi-heart favorites fs-6 ms-1" id="heart"></i>
+            <img src="2.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Miss Laverne</h5>
+              <p class="card-text">best seller</p>
+              <p class="card-text-p">200 SR</p>
+
+               <a href="#" class="btn btn-primary btn-animate align-items-center justify-content-center">Add to cart<i
+                  class="bi bi-bag fs-6 ms-1 "></i></a>
+
+
+            </div>
+          </div>
+        </div>
+
+
+
+        <div class="col-12 col-md-6 col-lg-3">
+
+          <div class="card" style="width: 15rem;  border-radius: 15px; background-color: #fdf4f9ff;">
+            <i class="bi bi-heart favorites fs-6 ms-1" id="heart"></i>
+
+            <img src="4.png" class="card-img-top" alt="...">
+
+            <div class="card-body">
+              <h5 class="card-title">Fearless</h5>
+              <p class="card-text">Musk 100 ml</p>
+              <p class="card-text-p">200 SR</p>
+
+              <a href="#" class="btn btn-primary btn-animate align-items-center justify-content-center">Add to cart<i
+                  class="bi bi-bag fs-6 ms-1 "></i></a>
+
+            </div>
+
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+
+          <div class="card" style="width: 15rem;  border-radius: 15px; background-color: #fdf4f9ff;">
+            <i class="bi bi-heart favorites fs-6 ms-1" id="heart"></i>
+            <img src="5.png" class="card-img-top" alt="...">
+
+            <div class="card-body">
+              <h5 class="card-title">Champion</h5>
+              <p class="card-text">Italian Bergamot 100ml</p>
+              <p class="card-text-p">200 SR</p>
+
+               <a href="#" class="btn btn-primary btn-animate align-items-center justify-content-center">Add to cart<i
+                  class="bi bi-bag fs-6 ms-1 "></i></a>
+
+            </div>
+
+          </div>
+        </div>
+
+
+
+
+        <div class="col-12 col-md-6 col-lg-3">
+
+          <div class="card" style="width: 15rem;  border-radius: 15px; background-color: #fdf4f9ff;">
+            <i class="bi bi-heart favorites fs-6 ms-1" id="heart"></i>
+            <img src="7.png" class="card-img-top" alt="...">
+
+            <div class="card-body">
+              <h5 class="card-title">Miss Laverne Garden</h5>
+              <p class="card-text">Red Fruits 100ml</p>
+              <p class="card-text-p">200 SR</p>
+
+               <a href="#" class="btn btn-primary btn-animate align-items-center justify-content-center">Add to cart<i
+                  class="bi bi-bag fs-6 ms-1 "></i></a>
+
+            </div>
+
+          </div>
+        </div>
+
+
+        <div class="col-12 col-md-6 col-lg-3">
+
+          <div class="card" style="width: 15rem;  border-radius: 15px; background-color: #fdf4f9ff;">
+            <i class="bi bi-heart favorites fs-6 ms-1" id="heart"></i>
+            <img src="8.png" class="card-img-top" alt="...">
+
+            <div class="card-body">
+              <h5 class="card-title">Declare 50</h5>
+              <p class="card-text">Musk 100 ml</p>
+              <p class="card-text-p">250SR</p>
+
+               <a href="#" class="btn btn-primary btn-animate align-items-center justify-content-center">Add to cart<i
+                  class="bi bi-bag fs-6 ms-1 "></i></a>
+
+            </div>
+
+          </div>
+        </div>
+
+
+        <div class="col-12 col-md-6 col-lg-3">
+
+          <div class="card" style="width: 15rem;  border-radius: 15px; background-color: #fdf4f9ff;">
+            <i class="bi bi-heart favorites fs-6 ms-1" id="heart"></i>
+            <img src="10.png" class="card-img-top" alt="...">
+
+            <div class="card-body">
+              <h5 class="card-title">Last Chance</h5>
+              <p class="card-text">Lily of the Valley 100 ml</p>
+              <p class="card-text-p">200 SR</p>
+
+              <a href="#" class="btn btn-primary btn-animate align-items-center justify-content-center">Add to cart<i
+                  class="bi bi-bag fs-6 ms-1 "></i></a>
+              </a>
+
+            </div>
+
+          </div>
+        </div>
+
+
+        <div class="col-12 col-md-6 col-lg-3">
+
+          <div class="card" style="width: 15rem;  border-radius: 15px; background-color: #fdf4f9ff;">
+            <i class="bi bi-heart favorites fs-6 ms-1" id="heart"></i>
+
+
+            <img src="113.png" class="card-img-top" alt="...">
+
+            <div class="card-body">
+              <h5 class="card-title">Forbidden</h5>
+              <p class="card-text">Black Cherry 100ml</p>
+              <p class="card-text-p">200 SR</p>
+              
+               <a href="#" class="btn btn-primary btn-animate align-items-center justify-content-center">Add to cart<i
+                  class="bi bi-bag fs-6 ms-1 "></i></a>
+
+            </div>
+            
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+  </section>
+
+
+
+
+  <section style="background-color: #f4e9f2b6; padding: 60px 0;">
+
+    <h1>Offers</h1>
+
+    <div class="container mt-4" id="Offers">
+      <div class="row gx-5">
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card mx-5" style="width: 15rem;  border-radius: 15px; background-color: #fdf4f9ff;">
+            <i class="bi bi-heart fs-6 ms-1" id="heart"></i>
+            <img src="15.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Garden and Dare</h5>
+              <p class="card-text">Two perfumes</p>
+              <p class="card-text-p">300 SR</p>
+
+
+              <a href="#" class="btn btn-primary btn-animate align-items-center justify-content-center">Add to cart<i
+                  class="bi bi-bag fs-6 ms-1 "></i></a>
+
+            </div>
+
+          </div>
+        </div>
+
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card mx-5" style="width: 15rem;  border-radius: 15px; background-color: #fdf4f9ff;">
+            <i class="bi bi-heart fs-6 ms-1" id="heart"></i>
+            <img src="12r.png" class="card-img-top" alt="...">
+
+            <div class="card-body">
+              <h5 class="card-title">Morning group</h5>
+              <p class="card-text">Three perfumes</p>
+              <p class="card-text-p">350 SR</p>
+
+
+
+              <a href="#" class="btn btn-primary btn-animate align-items-center justify-content-center">Add to cart<i
+                  class="bi bi-bag fs-6 ms-1 "></i></a>
+
+            </div>
+
+          </div>
+        </div>
+
+
+        <div class="col-12 col-md-6 col-lg-4 ">
+          <div class="card mx-5" style="width: 15rem;  border-radius: 15px; background-color: #fdf4f9ff; ">
+            <i class="bi bi-heart fs-6 ms-1" id="heart"></i>
+            <img src="a8c9b480-fba9-4f13.png" class="card-img-top" alt="...">
+
+            <div class="card-body">
+              <h5 class="card-title">Tyrant & Into the Sea</h5>
+              <p class="card-text">Two perfumes</p>
+              <p class="card-text-p">300 SR</p>
+              <a href="#" class="btn btn-primary btn-animate align-items-center justify-content-center">Add to cart <i
+                  class="bi bi-bag fs-6 ms-1 "></i></a>
+
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+
+    
+
+  </section>
+
+
+  <div class="best seller">
+
+  </div>
+
+  <section style="background-color: #f4e9f2b6; padding: 60px 0;">
+
+    <h1>Customer opinions</h1>
+
+    <div class="Customer opinions">
+
+      <div class="container-fluid mt-4">
+
+
+        <div class="cards-wrapper d-flex flex-row flex-nowrap overflow-auto p-3">
+          <div class="card me-3" style="width: 15rem; border-radius: 15px; background-color: #fdf4f9ff;">
+
+            <div class="card-bodyc5 text-center" #c1>
+              <img src="photo.png" class="card-img-top1" style="width: 100px;">
+              <h5 class="card-title">Champion</h5>
+              <h5 class="card-name"> Ahmed</h5>
+              <p class="card-namep">Heavy men's perfume, suitable for occasions</p>
+
+            </div>
+          </div>
+
+          <div class="card me-3" style="width: 15rem; border-radius: 15px; background-color: #fdf4f9ff;">
+
+
+            <div class="card-bodyc5 text-center" #c2>
+              <img src="photo.png" class="card-img-top1" style="width: 100px;">
+              <h5 class="card-title">Miss Laverne</h5>
+              <h5 class="card-name">Sarah</h5>
+              <p class="card-namep">My favorite perfume. I highly recommend it.</p>
+
+            </div>
+          </div>
+
+          <div class="card me-3" style="width: 15rem; border-radius: 15px; background-color: #fdf4f9ff;">
+
+            <div class="card-bodyc5 text-center" #c3>
+              <img src="photo.png" class="card-img-top1" style="width: 100px;">
+              <h5 class="card-title">Blue Lavern</h5>
+              <h5 class="card-name">Omar</h5>
+              <p class="card-namep">A very luxurious<br> perfume for winter</p>
+
+            </div>
+          </div>
+
+
+          <div class="card me-3" style="width: 15rem; border-radius: 15px; background-color: #fdf4f9ff;">
+
+            <div class="card-bodyc5 text-center" #c4>
+              <img src="photo.png" class="card-img-top1" style="width: 100px;">
+              <h5 class="card-title">Miss Laverne</h5>
+              <h5 class="card-name"> Nora</h5>
+              <p class="card-namep">Beautiful evening<br> women's perfume</p>
+
+
+            </div>
+          </div>
+
+          <div class="card me-3" style="width: 15rem; border-radius: 15px; background-color: #fdf4f9ff;">
+
+            <div class="card-bodyc5 text-center">
+              <img src="photo.png" class="card-img-top1" style="width: 100px;">
+              <h5 class="card-title">Declare 50</h5>
+              <h5 class="card-name">Dana</h5>
+              <p class="card-namep">A beautiful morning perfume, I recommend it</p>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+
+
+    </div>
+
+  </section>
+
+  <section style="background-color: #fcf7fbff; ">
+
+    <footer id="Contact Us" class="text-center mt-5">
+
+
+
+      <div class="container d-flex flex-column flex-md-row justify-content-center align-items-center gap-4">
+        <h6 class="mb-1 mb-md-0">Contact Us</h6>
+        <div class="d-flex justify-content-center align-items-center gap-3 fs-5 mb-1">
+          <a href="#" class="text-dark"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-dark"><i class="bi bi-whatsapp"></i></a>
+          <a href="#" class="text-dark"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="text-dark"><i class="bi bi-envelope"></i></a>
+
+        </div>
+
+        <p class="text-muted small mb-0">© 2025 Laverne | All Rights Reserved</p>
+      </div>
+    </footer>
+
+  </section>
+
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+  <script src="indxt.js"></script>
+  <script src="search.js"></script>
+
+
+
+</body>
+
+</html>

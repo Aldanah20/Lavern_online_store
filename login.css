@@ -1,0 +1,56 @@
+
+
+body{
+    background-color: #f4e9f2b6 !important;
+}
+
+
+
+
+
+.form-dan{
+    align-items: center !important;
+    justify-content: center !important;
+    display: flex !important;
+     margin-top: 70px !important;
+     margin-left: 25px !important;
+     
+}
+
+
+
+
+
+.form-dan form {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 380px; 
+}
+
+#dan-abd {
+  width: 100%;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 16px;
+  margin-top: 10px !important;
+}
+
+#h1-dan{
+    margin-top: 7% !important;
+    
+}
+
+.text-center{
+    font-size: 15px !important;
+}
+
+.text-center a{
+    color:rgb(208, 132, 150);
+    text-decoration: none;
+}
+
+
+

@@ -1,0 +1,21 @@
+
+[
+    {"id": 1 , "name": "Blue Lavern", "text": "Mandarin Incense 100ml", "price":"225RS" , "image":"1.png"},
+    {"id": 2 , "name": "Miss Laverne", "text": "best seller", "price":"200 SR" , "image":"2.png"},
+    {"id": 3 , "name": "Fearless", "text": "Musk 100 ml", "price":"200 SR" , "image":"4.png" },
+
+
+    {"id": 4 , "name": "Champion", "text": "Italian Bergamot 100ml", "price":"225 SR" , "image":"5.png"},
+    {"id": 5 , "name": "Miss Laverne Garden", "text": "Red Fruits 100ml", "price": "200 SR" , "image":"7.png"},
+    {"id": 6 , "name": "Declare 50", "text": "Musk 100 ml", "price":"250SR" ,"image":"8.png" },
+
+
+    {"id": 7 , "name": "Last Chance", "text": "Lily of the Valley 100 ml", "price":"200 SR", "image":"10.png" },
+    {"id": 8 , "name": "Forbidden", "text": "Black Cherry 100ml", "price":"200 SR" , "image":"113.png"},
+    {"id": 9 , "name": "Garden and Dare", "text": "Two perfumes", "price":"300 SR" , "image":"15.png"},
+
+    {"id": 10 , "name": "Morning group", "text": "Three perfumes", "price":"350 SR" , "image":"12r.png"},
+    {"id": 11 , "name": "Tyrant & Into the Sea", "text": "Two perfumes", "price":"300 SR" , "image":"a8c9b480-fba9-4f13.png" }
+
+  
+]

@@ -1,0 +1,94 @@
+
+body{
+    background-color: #f4e9f2;
+}
+
+.container{
+    
+     display: flex;
+    justify-content: center; 
+    align-items: center;     
+    flex-wrap: wrap;        
+    min-height: 50vh;       
+    margin: 0 ;         
+    width: 50% !important;
+    border: solid 1px black;
+    padding: 10px;
+    border: none;
+    border-radius: 15px !important;
+    background-color: rgba(208, 132, 150, 0.332);
+    box-shadow: 0 0 8px rgba(208, 132, 150, 0.568) ;
+    
+    
+ 
+    
+     
+}
+
+.card{
+    justify-content: center; 
+    align-items: center;
+    margin: 25px ;
+    margin-bottom: 0px !important;
+    width: 80%;
+    border-radius: 15px;
+    background-color: #fdf4f9ff;
+    border-radius: 15px !important;
+    
+}
+
+.card img{
+     margin-right: 90px !important;  
+     
+}
+
+
+.card h5 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  
+  
+}
+
+.card p {
+  margin: 5px 0 0 0;      
+  font-size: 14px;
+  color: #888;
+}
+
+.remove-item {
+  margin-left: 80px;       
+}
+
+#navbarSupportedContent {
+  display: flex;
+  justify-content: flex-end;
+
+}
+
+
+.btn-outline-dark{
+    background-color:  rgba(208, 132, 150, 0.408) !important;
+    color: #292929bf !important;
+    border-radius: 10px !important;
+     gap: 4px !important; 
+     border: solid 1px rgba(208, 132, 150, 0.568) !important;
+     font-weight: bold !important;
+}
+
+
+.btn-light{
+    background-color: rgba(0, 0, 0, 0.76)!important;
+    margin-left: 36%;
+    color: white !important;
+    border-radius: 10px !important;
+     gap: 4px !important; 
+     padding: 15px !important;
+     width: 30% !important;
+     font-weight: bold !important;
+     margin-top: -80px !important;
+     border: none !important;
+      box-shadow: 0 0 8px rgba(136, 136, 136, 0.568) !important ;
+
+}

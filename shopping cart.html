@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style2.css"></link>
+  <link href="https://fonts.googleapis.com/css2?family=Almarai&family=Poppins:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <title>lavern</title>
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-lite  fixed-top mt-0  p-0 pt-1 " style="
+    background-color: #f4e9f2;
+    
+    ">
+
+    <div class="container-fluid d-flex align-items-center">
+
+
+      <a class="navbar-brand  ms-5" href="#">
+        <h3>Laverne</h3>
+      </a>
+
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+       <a href="indxt.html" class="btn btn-outline-dark">back</a>
+      </div>
+
+    </div>
+
+  </nav>
+
+
+
+   
+  <section style=" padding: 60px 0;position: relative;"class="perfume-spray">
+
+   <h1 class="d-flex align-items-center justify-content-center mb-2 mt-5">
+  shopping cart
+  <i class="bi bi-bag ms-2" style="font-size: 28px; color: #d08496;"></i>
+   </h1>
+ 
+       
+
+
+
+        
+ <div id="cartItems" class="container my-5">
+ 
+</div>
+</div><button type="button" class="btn btn-light">Complete the payment</button>
+
+
+</section>
+
+
+
+
+
+
+<script src="indxt.js"></script>
+
+
+<div id="cartItems"></div>
+<script>
+window.onload = function() {
+  let cartItems = JSON.parse(localStorage.getItem('cart')) || [];
+  const container = document.getElementById('cartItems');
+
+  if (cartItems.length === 0) {
+    container.innerHTML = '<p class="text-center text-muted">The cart is empty.</p>';
+    return;
+  }
+
+  let html = '';
+  cartItems.forEach((item, index) => {
+    const numericPrice = parseFloat(item.price.replace(/[^0-9\.]/g, ""));
+    const totalPrice = (numericPrice * item.quantity).toFixed(2);
+
+    html += `
+      <div class="card mb-3 p-3">
+        <div class="d-flex justify-content-between align-items-center">
+          <div class="d-flex align-items-center">
+            <img src="${item.imgSrc}" width="70" class="me-3 rounded">
+            <div>
+              <h5>${item.title}</h5>
+              <p class="mb-0 text-muted">${item.price} x ${item.quantity} = ${totalPrice} SR</p>
+            </div>
+          </div>
+          <button class="btn btn-sm btn-outline-danger remove-item" onclick="removeItem(${index})">
+            <i class="bi bi-trash"></i>
+          </button>
+        </div>
+        
+      </div>
+    `;
+  });
+
+ 
+  const totalAmount = cartItems.reduce((sum, item) => {
+    const numericPrice = parseFloat(item.price.replace(/[^0-9\.]/g, ""));
+    return sum + numericPrice * item.quantity;
+  }, 0).toFixed(2);
+
+  html += `
+    <div class="d-flex justify-content-between mt-3 p-2 border-top">
+      <strong>Total:</strong>
+      <strong>${totalAmount} SR</strong>
+    </div>
+  `;
+
+  container.innerHTML = html;
+};
+
+
+function removeItem(index) {
+  let cartItems = JSON.parse(localStorage.getItem('cart')) || [];
+  cartItems.splice(index, 1);
+  localStorage.setItem('cart', JSON.stringify(cartItems));
+
+  
+  window.onload();
+}
+</script>
+
+
+</body>
+</html>
+
